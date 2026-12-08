@@ -12,21 +12,24 @@ export default function Hero() {
             </h1>
           </div>
           <h2 className="mt-3 text-2xl text-slate-600 dark:text-slate-300">
-            <Typewriter text="Full Stack Web Developer" delay={1200} />
+            <Typewriter text="Full Stack Web Developer" delay={500} />
           </h2>
           <p className="mt-4 max-w-md text-slate-500 dark:text-slate-400">
             <Typewriter
               text="I build responsive websites with React, Tailwind CSS and modern back-end tools."
               speed={30}
-              delay={2800}
+              delay={2000}
             />
           </p>
-          <div className="mt-6 flex justify-center gap-4 md:justify-start">
-            <a href="#projects" className="rounded-lg bg-sky-500 px-6 py-3 font-medium text-white hover:bg-sky-600">
+          <div className="mt-6 flex flex-wrap justify-center gap-4 md:justify-start">
+            <a href="#projects" className="rounded-lg bg-sky-500 px-6 py-3 font-medium text-white transition duration-300 hover:scale-105 hover:bg-sky-600">
               View Projects
             </a>
-            <a href="#contact" className="rounded-lg border border-sky-500 px-6 py-3 font-medium text-sky-500 hover:bg-sky-500 hover:text-white">
+            <a href="#contact" className="rounded-lg border border-sky-500 px-6 py-3 font-medium text-sky-500 transition duration-300 hover:scale-105 hover:bg-sky-500 hover:text-white">
               Contact Me
+            </a>
+            <a href="/cv.pdf" download="Set-Chanthy-CV.pdf" className="rounded-lg border border-fuchsia-500 px-6 py-3 font-medium text-fuchsia-500 transition duration-300 hover:scale-105 hover:bg-fuchsia-500 hover:text-white">
+              Download CV
             </a>
           </div>
         </div>
