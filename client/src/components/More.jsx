@@ -7,6 +7,7 @@ const cards = [
   { title: 'Extra Skills', items: [] },
   { title: 'Languages', items: ['Khmer (Native)', 'English (Intermediate)'] },
 ]
+
 // =======================================
 
 export default function More() {
@@ -30,7 +31,7 @@ export default function More() {
                   <li key={item}>{item}</li>
                 ))}
               </ul>
-            </div>
+            </div> 
           ))}
         </div>
       </div>
