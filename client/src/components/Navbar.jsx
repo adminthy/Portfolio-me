@@ -42,8 +42,12 @@ export default function Navbar() {
           >
             Hire Me
           </a>
-          <button onClick={open ? '✕' : '☰'} aria-label="Menu" className="cursor-pointer text-2xl md:hidden">
-            ☰
+          <button
+            onClick={() => setOpen(!open)}
+            aria-label="Menu"
+            className="cursor-pointer text-2xl md:hidden"
+          >
+            {open ? '✕' : '☰'}
           </button>
         </div>
       </nav>
