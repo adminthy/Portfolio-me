@@ -53,15 +53,22 @@ export default function Navbar() {
       </nav>
 
       {open && (
-        <ul className="space-y-3 px-4 pb-4 md:hidden">
-          {links.map((link) => (
-            <li key={link}>
-              <a href={`#${link.toLowerCase()}`} onClick={() => setOpen(false)} className={linkStyle}>
-                {link}
-              </a>
-            </li>
-          ))}
-        </ul>
+        <>
+          <div className="fixed inset-0 -z-10 md:hidden" onClick={() => setOpen(false)} />
+          <ul className="absolute top-full right-4 w-48 space-y-1 rounded-xl border border-slate-200 bg-white p-3 shadow-2xl dark:border-slate-700 dark:bg-slate-800 md:hidden">
+            {links.map((link) => (
+              <li key={link}>
+                <a
+                  href={`#${link.toLowerCase()}`}
+                  onClick={() => setOpen(false)}
+                  className="block rounded-lg px-3 py-2 transition duration-200 hover:bg-sky-500/10 hover:text-sky-400"
+                >
+                  {link}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </>
       )}
     </header>
   )
